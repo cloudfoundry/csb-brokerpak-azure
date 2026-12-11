@@ -32,7 +32,7 @@ plans:
   properties:
     ttl_hours: 8
     location: eastus2
-    deployments_json: '[{"name":"gpt-5-3-codex","model":"gpt-5.3-codex","version":"2026-02-24","capacity":10},{"name":"gpt-5-4","model":"gpt-5.4","version":"2026-03-05","capacity":10},{"name":"gpt-5-4-mini","model":"gpt-5.4-mini","version":"2026-03-17","capacity":10},{"name":"gpt-5-5","model":"gpt-5.5","version":"2026-04-24","capacity":10}]'
+    deployments_json: '[{"name":"gpt-5-3-codex","model":"gpt-5.3-codex","version":"2026-02-24","capacity":100},{"name":"gpt-5-4","model":"gpt-5.4","version":"2026-03-05","capacity":100},{"name":"gpt-5-4-mini","model":"gpt-5.4-mini","version":"2026-03-17","capacity":100},{"name":"gpt-5-5","model":"gpt-5.5","version":"2026-04-24","capacity":100}]'
     budget_amount: 100
     sku_name: S0
     deployment_sku_name: GlobalStandard
@@ -44,7 +44,7 @@ plans:
     `gpt-5.4`, `gpt-5.4-mini`, and `gpt-5.5` on Global Standard.
   display_name: Standard
   properties:
-    deployments_json: '[{"name":"gpt-5-3-codex","model":"gpt-5.3-codex","version":"2026-02-24","capacity":10},{"name":"gpt-5-4","model":"gpt-5.4","version":"2026-03-05","capacity":10},{"name":"gpt-5-4-mini","model":"gpt-5.4-mini","version":"2026-03-17","capacity":10},{"name":"gpt-5-5","model":"gpt-5.5","version":"2026-04-24","capacity":10}]'
+    deployments_json: '[{"name":"gpt-5-3-codex","model":"gpt-5.3-codex","version":"2026-02-24","capacity":100},{"name":"gpt-5-4","model":"gpt-5.4","version":"2026-03-05","capacity":100},{"name":"gpt-5-4-mini","model":"gpt-5.4-mini","version":"2026-03-17","capacity":100},{"name":"gpt-5-5","model":"gpt-5.5","version":"2026-04-24","capacity":100}]'
     budget_amount: 100
     sku_name: S0
     deployment_sku_name: GlobalStandard
@@ -62,8 +62,8 @@ provision:
       JSON array of Azure OpenAI deployment objects. Each object must include
       name, model, version, and capacity fields. Supported on both sandbox-8h
       and standard. Example:
-      '[{"name":"gpt-5-3-codex","model":"gpt-5.3-codex","version":"2026-02-24","capacity":10},{"name":"gpt-5-4","model":"gpt-5.4","version":"2026-03-05","capacity":10},{"name":"gpt-5-4-mini","model":"gpt-5.4-mini","version":"2026-03-17","capacity":10},{"name":"gpt-5-5","model":"gpt-5.5","version":"2026-04-24","capacity":10}]'
-    default: '[{"name":"gpt-5-3-codex","model":"gpt-5.3-codex","version":"2026-02-24","capacity":10},{"name":"gpt-5-4","model":"gpt-5.4","version":"2026-03-05","capacity":10},{"name":"gpt-5-4-mini","model":"gpt-5.4-mini","version":"2026-03-17","capacity":10},{"name":"gpt-5-5","model":"gpt-5.5","version":"2026-04-24","capacity":10}]'
+      '[{"name":"gpt-5-3-codex","model":"gpt-5.3-codex","version":"2026-02-24","capacity":100},{"name":"gpt-5-4","model":"gpt-5.4","version":"2026-03-05","capacity":100},{"name":"gpt-5-4-mini","model":"gpt-5.4-mini","version":"2026-03-17","capacity":100},{"name":"gpt-5-5","model":"gpt-5.5","version":"2026-04-24","capacity":100}]'
+    default: '[{"name":"gpt-5-3-codex","model":"gpt-5.3-codex","version":"2026-02-24","capacity":100},{"name":"gpt-5-4","model":"gpt-5.4","version":"2026-03-05","capacity":100},{"name":"gpt-5-4-mini","model":"gpt-5.4-mini","version":"2026-03-17","capacity":100},{"name":"gpt-5-5","model":"gpt-5.5","version":"2026-04-24","capacity":100}]'
   - field_name: deployment_sku_name
     type: string
     details: Azure OpenAI deployment type/SKU shared by all requested deployments in the instance. Use GlobalStandard for the default GPT-5 deployment set.
