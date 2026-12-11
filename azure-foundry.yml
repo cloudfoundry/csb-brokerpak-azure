@@ -100,15 +100,15 @@ provision:
   - field_name: deployment_name
     type: string
     details: Deployment name for the single model exposed through this Foundry-aligned service.
-    default: text-embedding-3-small
+    default: gpt-5-4-mini
   - field_name: model_name
     type: string
     details: Model identifier for the single deployment returned by this service.
-    default: text-embedding-3-small
+    default: gpt-5.4-mini
   - field_name: model_version
     type: string
     details: Model version for the single deployment returned by this service.
-    default: "1"
+    default: "2026-03-17"
   - field_name: model_capacity
     type: number
     details: Deployment capacity for the single model deployment.
